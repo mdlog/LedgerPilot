@@ -1,0 +1,156 @@
+{
+  "extracted": {
+    "coord_space": "norm1000",
+    "fields": {
+      "bank_account": {
+        "bbox_2d": [
+          80,
+          900,
+          520,
+          940
+        ],
+        "confidence": 0.96,
+        "raw_text": "US33-CITI-7720-1148",
+        "value": "US33-CITI-7720-1148"
+      },
+      "currency": {
+        "bbox_2d": [
+          80,
+          150,
+          200,
+          185
+        ],
+        "confidence": 0.99,
+        "raw_text": "USD",
+        "value": "USD"
+      },
+      "due_date": {
+        "bbox_2d": [
+          640,
+          150,
+          940,
+          190
+        ],
+        "confidence": 0.96,
+        "raw_text": "2026-02-14",
+        "value": "2026-02-14"
+      },
+      "invoice_date": {
+        "bbox_2d": [
+          640,
+          100,
+          940,
+          140
+        ],
+        "confidence": 0.52,
+        "raw_text": "2026-01-15",
+        "value": "2026-01-15"
+      },
+      "invoice_number": {
+        "bbox_2d": [
+          640,
+          40,
+          940,
+          80
+        ],
+        "confidence": 0.98,
+        "raw_text": "AAI-2026-33120",
+        "value": "AAI-2026-33120"
+      },
+      "po_number": {
+        "bbox_2d": [
+          640,
+          200,
+          940,
+          240
+        ],
+        "confidence": 0.58,
+        "raw_text": "PO-12140",
+        "value": "PO-12140"
+      },
+      "subtotal": {
+        "bbox_2d": [
+          700,
+          700,
+          940,
+          740
+        ],
+        "confidence": 0.97,
+        "raw_text": "5000.00",
+        "value": "5000.00"
+      },
+      "tax": {
+        "bbox_2d": [
+          700,
+          750,
+          940,
+          790
+        ],
+        "confidence": 0.95,
+        "raw_text": "0.00",
+        "value": "0.00"
+      },
+      "total_amount": {
+        "bbox_2d": [
+          700,
+          810,
+          940,
+          860
+        ],
+        "confidence": 0.98,
+        "raw_text": "5000.00",
+        "value": "5000.00"
+      },
+      "vendor_name": {
+        "bbox_2d": [
+          80,
+          40,
+          520,
+          90
+        ],
+        "confidence": 0.98,
+        "raw_text": "Aurora Analytics Inc",
+        "value": "Aurora Analytics Inc"
+      },
+      "vendor_tax_id": {
+        "bbox_2d": [
+          80,
+          100,
+          360,
+          135
+        ],
+        "confidence": 0.96,
+        "raw_text": "US-27-7741200",
+        "value": "US-27-7741200"
+      }
+    },
+    "line_items": [
+      {
+        "amount": 5000.0,
+        "bbox_2d": [
+          80,
+          300,
+          940,
+          335
+        ],
+        "description": "Analytics subscription (yr)",
+        "qty": 1,
+        "unit_price": 5000.0
+      }
+    ]
+  },
+  "ground_truth": {
+    "bank_account": "US33-CITI-7720-1148",
+    "currency": "USD",
+    "due_date": "2026-02-14",
+    "invoice_date": "2026-01-15",
+    "invoice_number": "AAI-2026-33120",
+    "po_number": "PO-11240",
+    "subtotal": "5000.00",
+    "tax": "0.00",
+    "total_amount": "5000.00",
+    "vendor_name": "Aurora Analytics Inc",
+    "vendor_tax_id": "US-27-7741200"
+  },
+  "key": "INV-015"
+}

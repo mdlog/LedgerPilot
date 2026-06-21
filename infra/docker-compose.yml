@@ -1,0 +1,37 @@
+# LedgerPilot — backend only (optional convenience wrapper around the Dockerfile).
+#
+# Run from the REPOSITORY ROOT so the build context includes backend/ and seed/:
+#   docker compose -f infra/docker-compose.yml up --build
+#
+# Replay mode (default) needs no API key. For live mode, create a .env file next
+# to this compose file with DASHSCOPE_API_KEY=... and LEDGERPILOT_MODE=live, or
+# export them in your shell before `docker compose up`.
+
+services:
+  backend:
+    build:
+      # Build context = repo root (one level up from this file).
+      context: ..
+      dockerfile: infra/Dockerfile
+    image: ledgerpilot-backend:latest
+    container_name: ledgerpilot-backend
+    ports:
+      - "8000:8000"
+    environment:
+      LEDGERPILOT_MODE: "${LEDGERPILOT_MODE:-replay}"
+      DASHSCOPE_API_KEY: "${DASHSCOPE_API_KEY:-}"
+      DASHSCOPE_BASE_URL: "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+      FRONTEND_ORIGIN: "${FRONTEND_ORIGIN:-http://localhost:5173}"
+    # Persist the SQLite db + uploads across container restarts.
+    volumes:
+      - ledgerpilot-var:/app/backend/var
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0) if urllib.request.urlopen('http://127.0.0.1:8000/health').status==200 else sys.exit(1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  ledgerpilot-var:

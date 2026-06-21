@@ -1,0 +1,168 @@
+{
+  "extracted": {
+    "coord_space": "norm1000",
+    "fields": {
+      "bank_account": {
+        "bbox_2d": [
+          80,
+          900,
+          520,
+          940
+        ],
+        "confidence": 0.66,
+        "raw_text": "US64-BOFA-0491-7723",
+        "value": "US64-BOFA-0491-7723"
+      },
+      "currency": {
+        "bbox_2d": [
+          80,
+          150,
+          200,
+          185
+        ],
+        "confidence": 0.99,
+        "raw_text": "USD",
+        "value": "USD"
+      },
+      "due_date": {
+        "bbox_2d": [
+          640,
+          150,
+          940,
+          190
+        ],
+        "confidence": 0.96,
+        "raw_text": "2026-06-11",
+        "value": "2026-06-11"
+      },
+      "invoice_date": {
+        "bbox_2d": [
+          640,
+          100,
+          940,
+          140
+        ],
+        "confidence": 0.97,
+        "raw_text": "2026-05-12",
+        "value": "2026-05-12"
+      },
+      "invoice_number": {
+        "bbox_2d": [
+          640,
+          40,
+          940,
+          80
+        ],
+        "confidence": 0.98,
+        "raw_text": "NW-2026-00417",
+        "value": "NW-2026-00417"
+      },
+      "po_number": {
+        "bbox_2d": [
+          640,
+          200,
+          940,
+          240
+        ],
+        "confidence": 0.95,
+        "raw_text": "PO-77821",
+        "value": "PO-77821"
+      },
+      "subtotal": {
+        "bbox_2d": [
+          700,
+          700,
+          940,
+          740
+        ],
+        "confidence": 0.97,
+        "raw_text": "4200.00",
+        "value": "4200.00"
+      },
+      "tax": {
+        "bbox_2d": [
+          700,
+          750,
+          700,
+          790
+        ],
+        "confidence": 0.52,
+        "raw_text": "29.40",
+        "value": "29.40"
+      },
+      "total_amount": {
+        "bbox_2d": [
+          700,
+          810,
+          940,
+          860
+        ],
+        "confidence": 0.98,
+        "raw_text": "4494.00",
+        "value": "4494.00"
+      },
+      "vendor_name": {
+        "bbox_2d": [
+          80,
+          40,
+          520,
+          90
+        ],
+        "confidence": 0.98,
+        "raw_text": "Northwind Office Supplies LLC",
+        "value": "Northwind Office Supplies LLC"
+      },
+      "vendor_tax_id": {
+        "bbox_2d": [
+          80,
+          100,
+          360,
+          135
+        ],
+        "confidence": 0.97,
+        "raw_text": "US-48-2910037",
+        "value": "US-48-2910037"
+      }
+    },
+    "line_items": [
+      {
+        "amount": 2100.0,
+        "bbox_2d": [
+          80,
+          300,
+          940,
+          335
+        ],
+        "description": "A4 paper 80gsm",
+        "qty": 60,
+        "unit_price": 35.0
+      },
+      {
+        "amount": 2100.0,
+        "bbox_2d": [
+          80,
+          340,
+          940,
+          375
+        ],
+        "description": "Toner cartridge",
+        "qty": 7,
+        "unit_price": 300.0
+      }
+    ]
+  },
+  "ground_truth": {
+    "bank_account": "US64-BOFA-0419-7723",
+    "currency": "USD",
+    "due_date": "2026-06-11",
+    "invoice_date": "2026-05-12",
+    "invoice_number": "NW-2026-00417",
+    "po_number": "PO-77821",
+    "subtotal": "4200.00",
+    "tax": "294.00",
+    "total_amount": "4494.00",
+    "vendor_name": "Northwind Office Supplies LLC",
+    "vendor_tax_id": "US-48-2910037"
+  },
+  "key": "INV-001"
+}

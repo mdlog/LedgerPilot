@@ -1,0 +1,3 @@
+"""LedgerPilot — vision-grounded, confidence-gated autonomous Accounts-Payable agent."""
+
+__version__ = "1.0.0"

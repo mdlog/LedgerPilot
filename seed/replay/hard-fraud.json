@@ -1,0 +1,152 @@
+{
+  "fields": {
+    "vendor_name": {
+      "value": "Sumber Jaya Logistics",
+      "bbox_2d": [
+        60.0,
+        42.4,
+        620.0,
+        77.8
+      ],
+      "raw_text": "Sumber Jaya Logistics",
+      "confidence": 0.96
+    },
+    "vendor_tax_id": {
+      "value": "01.234.567.8-901.000",
+      "bbox_2d": [
+        150.0,
+        106.1,
+        470.0,
+        130.1
+      ],
+      "raw_text": "01.234.567.8-901.000",
+      "confidence": 0.96
+    },
+    "bank_account": {
+      "value": "9876543210",
+      "bbox_2d": [
+        150.0,
+        135.8,
+        470.0,
+        159.8
+      ],
+      "raw_text": "9876543210",
+      "confidence": 0.95
+    },
+    "currency": {
+      "value": "IDR",
+      "bbox_2d": [
+        150.0,
+        165.5,
+        270.0,
+        189.5
+      ],
+      "raw_text": "IDR",
+      "confidence": 0.96
+    },
+    "invoice_number": {
+      "value": "INV-2026-0512",
+      "bbox_2d": [
+        760.0,
+        106.1,
+        960.0,
+        130.1
+      ],
+      "raw_text": "INV-2026-0512",
+      "confidence": 0.96
+    },
+    "invoice_date": {
+      "value": "2026-06-18",
+      "bbox_2d": [
+        760.0,
+        135.8,
+        960.0,
+        159.8
+      ],
+      "raw_text": "2026-06-18",
+      "confidence": 0.96
+    },
+    "due_date": {
+      "value": "2026-07-18",
+      "bbox_2d": [
+        760.0,
+        165.5,
+        960.0,
+        189.5
+      ],
+      "raw_text": "2026-07-18",
+      "confidence": 0.96
+    },
+    "po_number": {
+      "value": "PO-7781",
+      "bbox_2d": [
+        760.0,
+        195.2,
+        960.0,
+        219.2
+      ],
+      "raw_text": "PO-7781",
+      "confidence": 0.96
+    },
+    "subtotal": {
+      "value": "12500000",
+      "bbox_2d": [
+        740.0,
+        693.1,
+        960.0,
+        717.1
+      ],
+      "raw_text": "12500000",
+      "confidence": 0.96
+    },
+    "tax": {
+      "value": "1375000",
+      "bbox_2d": [
+        740.0,
+        722.8,
+        960.0,
+        746.8
+      ],
+      "raw_text": "1375000",
+      "confidence": 0.96
+    },
+    "total_amount": {
+      "value": "13875000",
+      "bbox_2d": [
+        740.0,
+        758.1,
+        960.0,
+        789.3
+      ],
+      "raw_text": "13875000",
+      "confidence": 0.96
+    }
+  },
+  "line_items": [
+    {
+      "description": "Freight forwarding Jakarta to Surabaya",
+      "qty": 5,
+      "unit_price": 1500000,
+      "amount": 7500000,
+      "bbox_2d": [
+        60.0,
+        332.4,
+        960.0,
+        356.4
+      ]
+    },
+    {
+      "description": "Warehouse handling (per pallet)",
+      "qty": 50,
+      "unit_price": 100000,
+      "amount": 5000000,
+      "bbox_2d": [
+        60.0,
+        374.8,
+        960.0,
+        398.9
+      ]
+    }
+  ],
+  "coord_space": "norm1000"
+}

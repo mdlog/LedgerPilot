@@ -1,0 +1,4524 @@
+{
+  "n_docs": 25,
+  "n_fields": 275,
+  "n_correct": 206,
+  "accuracy": 0.7490909090909091,
+  "calibration": [
+    {
+      "bucket": ">=0.95",
+      "count": 192,
+      "correct": 190,
+      "accuracy": 0.9895833333333334
+    },
+    {
+      "bucket": "0.90-0.95",
+      "count": 13,
+      "correct": 12,
+      "accuracy": 0.9230769230769231
+    },
+    {
+      "bucket": "0.70-0.90",
+      "count": 63,
+      "correct": 4,
+      "accuracy": 0.06349206349206349
+    },
+    {
+      "bucket": "<0.70",
+      "count": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  ],
+  "calibration_monotonic": true,
+  "auto_precision": 0.9850746268656716,
+  "auto_count": 201,
+  "error_recall": 0.9565217391304348,
+  "n_errors": 69,
+  "errors_caught": 66,
+  "errors_leaked_as_auto": [
+    {
+      "doc": "INV-004",
+      "field": "due_date",
+      "extracted": "2026-06-29",
+      "ground_truth": "2026-06-28",
+      "confidence": 0.944
+    },
+    {
+      "doc": "INV-010",
+      "field": "bank_account",
+      "extracted": "BNI-0455-7718-2200",
+      "ground_truth": "BNI-0455-7781-2200",
+      "confidence": 0.964
+    },
+    {
+      "doc": "INV-020",
+      "field": "invoice_number",
+      "extracted": "TVC-2026-2240",
+      "ground_truth": "TVC-2026-2204",
+      "confidence": 0.96
+    }
+  ],
+  "status_distribution": {
+    "REVIEW": 74,
+    "AUTO": 201
+  },
+  "per_field_accuracy": {
+    "bank_account": {
+      "count": 25,
+      "correct": 15,
+      "accuracy": 0.6
+    },
+    "currency": {
+      "count": 25,
+      "correct": 24,
+      "accuracy": 0.96
+    },
+    "due_date": {
+      "count": 25,
+      "correct": 19,
+      "accuracy": 0.76
+    },
+    "invoice_date": {
+      "count": 25,
+      "correct": 21,
+      "accuracy": 0.84
+    },
+    "invoice_number": {
+      "count": 25,
+      "correct": 18,
+      "accuracy": 0.72
+    },
+    "po_number": {
+      "count": 25,
+      "correct": 14,
+      "accuracy": 0.56
+    },
+    "subtotal": {
+      "count": 25,
+      "correct": 18,
+      "accuracy": 0.72
+    },
+    "tax": {
+      "count": 25,
+      "correct": 17,
+      "accuracy": 0.68
+    },
+    "total_amount": {
+      "count": 25,
+      "correct": 20,
+      "accuracy": 0.8
+    },
+    "vendor_name": {
+      "count": 25,
+      "correct": 24,
+      "accuracy": 0.96
+    },
+    "vendor_tax_id": {
+      "count": 25,
+      "correct": 16,
+      "accuracy": 0.64
+    }
+  },
+  "rows": [
+    {
+      "doc": "INV-001",
+      "field": "bank_account",
+      "extracted": "US64-BOFA-0491-7723",
+      "ground_truth": "US64-BOFA-0419-7723",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "due_date",
+      "extracted": "2026-06-11",
+      "ground_truth": "2026-06-11",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "invoice_date",
+      "extracted": "2026-05-12",
+      "ground_truth": "2026-05-12",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "invoice_number",
+      "extracted": "NW-2026-00417",
+      "ground_truth": "NW-2026-00417",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "po_number",
+      "extracted": "PO-77821",
+      "ground_truth": "PO-77821",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "subtotal",
+      "extracted": "4200.00",
+      "ground_truth": "4200.00",
+      "correct": true,
+      "confidence": 0.913,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "tax",
+      "extracted": "29.40",
+      "ground_truth": "294.00",
+      "correct": false,
+      "confidence": 0.653,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.52,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "total_amount",
+      "extracted": "4494.00",
+      "ground_truth": "4494.00",
+      "correct": true,
+      "confidence": 0.917,
+      "status": "REVIEW",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "vendor_name",
+      "extracted": "Northwind Office Supplies LLC",
+      "ground_truth": "Northwind Office Supplies LLC",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-001",
+      "field": "vendor_tax_id",
+      "extracted": "US-48-2910037",
+      "ground_truth": "US-48-2910037",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "bank_account",
+      "extracted": "BCA-2740-559001",
+      "ground_truth": "BCA-2740-559001",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "currency",
+      "extracted": "IDR",
+      "ground_truth": "IDR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "due_date",
+      "extracted": "2026-05-03",
+      "ground_truth": "2026-05-03",
+      "correct": true,
+      "confidence": 0.82,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.55,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "invoice_date",
+      "extracted": "2026-04-03",
+      "ground_truth": "2026-04-03",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "invoice_number",
+      "extracted": "SCA/2026/0152",
+      "ground_truth": "SCA/2026/0152",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "po_number",
+      "extracted": "PO-IDN-3931",
+      "ground_truth": "PO-IDN-3391",
+      "correct": false,
+      "confidence": 0.832,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.58,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "subtotal",
+      "extracted": "12500000.00",
+      "ground_truth": "12500000.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "tax",
+      "extracted": "1375000.00",
+      "ground_truth": "1375000.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "total_amount",
+      "extracted": "13785000.00",
+      "ground_truth": "13875000.00",
+      "correct": false,
+      "confidence": 0.768,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "vendor_name",
+      "extracted": "PT Sumber Cahaya Abadi",
+      "ground_truth": "PT Sumber Cahaya Abadi",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-002",
+      "field": "vendor_tax_id",
+      "extracted": "01.234.576.8-901.000",
+      "ground_truth": "01.234.567.8-901.000",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "bank_account",
+      "extracted": "ICBC-6222-0210-3389-117",
+      "ground_truth": "ICBC-6222-0210-3398-117",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "currency",
+      "extracted": "CNY",
+      "ground_truth": "CNY",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "due_date",
+      "extracted": "2026-04-06",
+      "ground_truth": "2026-04-06",
+      "correct": true,
+      "confidence": 0.92,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.8,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "invoice_date",
+      "extracted": "2026-07-03",
+      "ground_truth": "2026-03-07",
+      "correct": false,
+      "confidence": 0.844,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.61,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "invoice_number",
+      "extracted": "HT-2026-008842",
+      "ground_truth": "HT-2026-008842",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "po_number",
+      "extracted": "CN-PO-51520",
+      "ground_truth": "CN-PO-55120",
+      "correct": false,
+      "confidence": 0.84,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "subtotal",
+      "extracted": "88000.00",
+      "ground_truth": "88000.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "tax",
+      "extracted": "11440.00",
+      "ground_truth": "11440.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "total_amount",
+      "extracted": "99440.00",
+      "ground_truth": "99440.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "vendor_name",
+      "extracted": "上海恒通物流有限公司",
+      "ground_truth": "上海恒通物流有限公司",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-003",
+      "field": "vendor_tax_id",
+      "extracted": "91310000MA1FL2K3X7",
+      "ground_truth": "91310000MA1FL2K3X7",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "bank_account",
+      "extracted": "DE89-3704-0044",
+      "ground_truth": "DE89-3704-0044-0532-0130-00",
+      "correct": false,
+      "confidence": 0.696,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.44,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "currency",
+      "extracted": "EUR",
+      "ground_truth": "EUR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "due_date",
+      "extracted": "2026-06-29",
+      "ground_truth": "2026-06-28",
+      "correct": false,
+      "confidence": 0.944,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.86,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "invoice_date",
+      "extracted": "2026-05-29",
+      "ground_truth": "2026-05-29",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "invoice_number",
+      "extracted": "MPD-2026-0931",
+      "ground_truth": "MPD-2026-0931",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "po_number",
+      "extracted": "PO-EU-1180",
+      "ground_truth": "PO-EU-1180",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "subtotal",
+      "extracted": "3060.00",
+      "ground_truth": "3600.00",
+      "correct": false,
+      "confidence": 0.82,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.55,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "tax",
+      "extracted": "684.00",
+      "ground_truth": "684.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "total_amount",
+      "extracted": "4284.00",
+      "ground_truth": "4284.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "vendor_name",
+      "extracted": "Meridian Print & Design GmbH",
+      "ground_truth": "Meridian Print & Design GmbH",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-004",
+      "field": "vendor_tax_id",
+      "extracted": "DE-2278-44190",
+      "ground_truth": "DE-2278-44190",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "bank_account",
+      "extracted": "CH93-0076-2011-6283-5295-7",
+      "ground_truth": "CH93-0076-2011-6238-5295-7",
+      "correct": false,
+      "confidence": 0.868,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.67,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "currency",
+      "extracted": "EUR",
+      "ground_truth": "EUR",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "due_date",
+      "extracted": "2026-03-20",
+      "ground_truth": "2026-03-20",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "invoice_date",
+      "extracted": "2026-02-18",
+      "ground_truth": "2026-02-18",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "invoice_number",
+      "extracted": "HC-2026-7714",
+      "ground_truth": "HC-2026-7741",
+      "correct": false,
+      "confidence": 0.856,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.64,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "po_number",
+      "extracted": "PO-CH-2240",
+      "ground_truth": "PO-CH-2204",
+      "correct": false,
+      "confidence": 0.836,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.59,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "subtotal",
+      "extracted": "15080.00",
+      "ground_truth": "15800.00",
+      "correct": false,
+      "confidence": 0.828,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.57,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "tax",
+      "extracted": "1246.00",
+      "ground_truth": "1264.00",
+      "correct": false,
+      "confidence": 0.752,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.58,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "total_amount",
+      "extracted": "17064.00",
+      "ground_truth": "17064.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "vendor_name",
+      "extracted": "Helvetica Components SA",
+      "ground_truth": "Helvetica Components SA",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-005",
+      "field": "vendor_tax_id",
+      "extracted": "CHE-114.880.221",
+      "ground_truth": "CHE-114.880.221",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "bank_account",
+      "extracted": "Mandiri-1370-0099-2231",
+      "ground_truth": "Mandiri-1370-0099-2231",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "currency",
+      "extracted": "IDR",
+      "ground_truth": "IDR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "due_date",
+      "extracted": "2026-02-21",
+      "ground_truth": "2026-02-21",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "invoice_date",
+      "extracted": "2026-01-22",
+      "ground_truth": "2026-01-22",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "invoice_number",
+      "extracted": "MTN-2O26-0044",
+      "ground_truth": "MTN-2026-0044",
+      "correct": false,
+      "confidence": 0.876,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.69,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "po_number",
+      "extracted": "PO-IDN-7714",
+      "ground_truth": "PO-IDN-7714",
+      "correct": true,
+      "confidence": 0.972,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.93,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "subtotal",
+      "extracted": "7800000.00",
+      "ground_truth": "7800000.00",
+      "correct": true,
+      "confidence": 0.909,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "tax",
+      "extracted": "85800.00",
+      "ground_truth": "858000.00",
+      "correct": false,
+      "confidence": 0.645,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.5,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "total_amount",
+      "extracted": "8658000.00",
+      "ground_truth": "8658000.00",
+      "correct": true,
+      "confidence": 0.901,
+      "status": "REVIEW",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "vendor_name",
+      "extracted": "CV Mitra Teknik Nusantara",
+      "ground_truth": "CV Mitra Teknik Nusantara",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-006",
+      "field": "vendor_tax_id",
+      "extracted": "02.998.101.4-432.000",
+      "ground_truth": "02.998.110.4-432.000",
+      "correct": false,
+      "confidence": 0.852,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.63,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "bank_account",
+      "extracted": "GB29-NWBK-6016-1331-9268-19",
+      "ground_truth": "GB29-NWBK-6016-1331-9268-19",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "currency",
+      "extracted": "GBP",
+      "ground_truth": "GBP",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "due_date",
+      "extracted": "2026-07-01",
+      "ground_truth": "2026-07-01",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "invoice_date",
+      "extracted": "2026-06-10",
+      "ground_truth": "2026-06-01",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "invoice_number",
+      "extracted": "PEN-2026-04419",
+      "ground_truth": "PEN-2026-04419",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "po_number",
+      "extracted": "PO-UK-9930",
+      "ground_truth": "PO-UK-9930",
+      "correct": true,
+      "confidence": 0.8,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.5,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "subtotal",
+      "extracted": "2400.00",
+      "ground_truth": "2400.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "tax",
+      "extracted": "480.00",
+      "ground_truth": "480.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "total_amount",
+      "extracted": "2880.00",
+      "ground_truth": "2880.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "vendor_name",
+      "extracted": "Pennine Logistics Ltd",
+      "ground_truth": "Pennine Logistics Ltd",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-007",
+      "field": "vendor_tax_id",
+      "extracted": "GB-382-7714-09",
+      "ground_truth": "GB-382-7741-09",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "bank_account",
+      "extracted": "CCB-6217-0021-8874-3320",
+      "ground_truth": "CCB-6217-0021-8847-3320",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "currency",
+      "extracted": "CNY",
+      "ground_truth": "CNY",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "due_date",
+      "extracted": "2026-04-04",
+      "ground_truth": "2026-04-14",
+      "correct": false,
+      "confidence": 0.852,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.63,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "invoice_date",
+      "extracted": "2026-03-15",
+      "ground_truth": "2026-03-15",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "invoice_number",
+      "extracted": "RJ-2026-013307",
+      "ground_truth": "RJ-2026-013307",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "po_number",
+      "extracted": "CN-PO-88120",
+      "ground_truth": "CN-PO-88210",
+      "correct": false,
+      "confidence": 0.836,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.59,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "subtotal",
+      "extracted": "256000.00",
+      "ground_truth": "256000.00",
+      "correct": true,
+      "confidence": 0.909,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "tax",
+      "extracted": "33280.00",
+      "ground_truth": "33280.00",
+      "correct": true,
+      "confidence": 0.905,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "total_amount",
+      "extracted": "28928.00",
+      "ground_truth": "289280.00",
+      "correct": false,
+      "confidence": 0.665,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.55,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "vendor_name",
+      "extracted": "深圳市锐捷电子科技有限公司",
+      "ground_truth": "深圳市锐捷电子科技有限公司",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-008",
+      "field": "vendor_tax_id",
+      "extracted": "91440300MA5DGT99X1",
+      "ground_truth": "91440300MA5DGT99X1",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "bank_account",
+      "extracted": "US21-WFBK-3301-8841",
+      "ground_truth": "US21-WFBK-3301-8841",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "due_date",
+      "extracted": "2026-05-31",
+      "ground_truth": "2026-05-31",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "invoice_date",
+      "extracted": "2026-05-01",
+      "ground_truth": "2026-05-01",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "invoice_number",
+      "extracted": "CCS-2026-22019",
+      "ground_truth": "CCS-2026-22019",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "po_number",
+      "extracted": "PO-45402",
+      "ground_truth": "PO-44502",
+      "correct": false,
+      "confidence": 0.84,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "subtotal",
+      "extracted": "9900.00",
+      "ground_truth": "9000.00",
+      "correct": false,
+      "confidence": 0.788,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.57,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.6
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "tax",
+      "extracted": "0.00",
+      "ground_truth": "0.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "total_amount",
+      "extracted": "9000.00",
+      "ground_truth": "9000.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "vendor_name",
+      "extracted": "Cascade Cloud Services Inc",
+      "ground_truth": "Cascade Cloud Services Inc",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-009",
+      "field": "vendor_tax_id",
+      "extracted": "US-91-3380124",
+      "ground_truth": "US-91-3380124",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "bank_account",
+      "extracted": "BNI-0455-7718-2200",
+      "ground_truth": "BNI-0455-7781-2200",
+      "correct": false,
+      "confidence": 0.964,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.91,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "currency",
+      "extracted": "IDR",
+      "ground_truth": "IDR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "due_date",
+      "extracted": "2026-03-11",
+      "ground_truth": "2026-03-11",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "invoice_date",
+      "extracted": "2026-02-19",
+      "ground_truth": "2026-02-09",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "invoice_number",
+      "extracted": "APS-2026-0771",
+      "ground_truth": "APS-2026-0771",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "po_number",
+      "extracted": "PO-IDN-2208",
+      "ground_truth": "PO-IDN-2208",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "subtotal",
+      "extracted": "45000000.00",
+      "ground_truth": "45000000.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "tax",
+      "extracted": "4950000.00",
+      "ground_truth": "4950000.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "total_amount",
+      "extracted": "49950000.00",
+      "ground_truth": "49950000.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "vendor_name",
+      "extracted": "PT Andalan Pangan Sejahtera",
+      "ground_truth": "PT Andalan Pangan Sejahtera",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-010",
+      "field": "vendor_tax_id",
+      "extracted": "04.515.220.7-019.000",
+      "ground_truth": "04.551.220.7-019.000",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "bank_account",
+      "extracted": "FI21-1234-5600-0070-85",
+      "ground_truth": "FI21-1234-5600-0007-85",
+      "correct": false,
+      "confidence": 0.86,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.65,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "currency",
+      "extracted": "EUR",
+      "ground_truth": "EUR",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "due_date",
+      "extracted": "2026-05-21",
+      "ground_truth": "2026-05-21",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "invoice_date",
+      "extracted": "2026-04-21",
+      "ground_truth": "2026-04-21",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "invoice_number",
+      "extracted": "BFO-2026-3381",
+      "ground_truth": "BFO-2026-3318",
+      "correct": false,
+      "confidence": 0.86,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.65,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "po_number",
+      "extracted": "PO-FI-6610",
+      "ground_truth": "PO-FI-6610",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "subtotal",
+      "extracted": "11020.00",
+      "ground_truth": "11200.00",
+      "correct": false,
+      "confidence": 0.784,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.56,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.6
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "tax",
+      "extracted": "2688.00",
+      "ground_truth": "2688.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "total_amount",
+      "extracted": "13888.00",
+      "ground_truth": "13888.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "vendor_name",
+      "extracted": "Borealis Furniture Oy",
+      "ground_truth": "Borealis Furniture Oy",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-011",
+      "field": "vendor_tax_id",
+      "extracted": "FI-2887441-2",
+      "ground_truth": "FI-2887441-2",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "bank_account",
+      "extracted": "US77-CHAS-2218-9043",
+      "ground_truth": "US77-CHAS-2218-9043",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "due_date",
+      "extracted": "2026-07-05",
+      "ground_truth": "2026-07-05",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "invoice_date",
+      "extracted": "2026-06-05",
+      "ground_truth": "2026-06-05",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "invoice_number",
+      "extracted": "SDC-2026-90017",
+      "ground_truth": "SDC-2026-90017",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "po_number",
+      "extracted": "PO-39314",
+      "ground_truth": "PO-33914",
+      "correct": false,
+      "confidence": 0.828,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.57,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "subtotal",
+      "extracted": "6030.00",
+      "ground_truth": "6300.00",
+      "correct": false,
+      "confidence": 0.76,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.5,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.6
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "tax",
+      "extracted": "441.00",
+      "ground_truth": "441.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "total_amount",
+      "extracted": "6741.00",
+      "ground_truth": "6741.00",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "vendor_name",
+      "extracted": "Status Datalink Corp",
+      "ground_truth": "Stratus Datalink Corp",
+      "correct": false,
+      "confidence": 0.872,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.68,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-012",
+      "field": "vendor_tax_id",
+      "extracted": "US-55-2049913",
+      "ground_truth": "US-55-2049913",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "bank_account",
+      "extracted": "ABC-6228-4801-9930-722",
+      "ground_truth": "ABC-6228-4801-9930-722",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "currency",
+      "extracted": "CNY",
+      "ground_truth": "CNY",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "due_date",
+      "extracted": "2026-06-09",
+      "ground_truth": "2026-06-19",
+      "correct": false,
+      "confidence": 0.844,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.61,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "invoice_date",
+      "extracted": "2026-05-20",
+      "ground_truth": "2026-05-20",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "invoice_number",
+      "extracted": "HX-2026-005519",
+      "ground_truth": "HX-2026-005519",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "po_number",
+      "extracted": "CN-PO-31188",
+      "ground_truth": "CN-PO-31188",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "subtotal",
+      "extracted": "120000.00",
+      "ground_truth": "120000.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "tax",
+      "extracted": "7200.00",
+      "ground_truth": "7200.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "total_amount",
+      "extracted": "127200.00",
+      "ground_truth": "127200.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "vendor_name",
+      "extracted": "北京华信咨询有限公司",
+      "ground_truth": "北京华信咨询有限公司",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-013",
+      "field": "vendor_tax_id",
+      "extracted": "91110108MA01CW7K2B",
+      "ground_truth": "91110108MA01CW7K2D",
+      "correct": false,
+      "confidence": 0.856,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.64,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "bank_account",
+      "extracted": "GB94-BARC-2003-1842-7733-01",
+      "ground_truth": "GB94-BARC-2003-1842-7733-01",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "currency",
+      "extracted": "GBP",
+      "ground_truth": "GBP",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "due_date",
+      "extracted": "2026-04-29",
+      "ground_truth": "2026-04-29",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "invoice_date",
+      "extracted": "2026-03-30",
+      "ground_truth": "2026-03-30",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "invoice_number",
+      "extracted": "CT-2026-1118",
+      "ground_truth": "CT-2026-1188",
+      "correct": false,
+      "confidence": 0.88,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.7,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "po_number",
+      "extracted": "PO-UK-5521",
+      "ground_truth": "PO-UK-5521",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "subtotal",
+      "extracted": "8100.00",
+      "ground_truth": "8400.00",
+      "correct": false,
+      "confidence": 0.756,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.49,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.6
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "tax",
+      "extracted": "1680.00",
+      "ground_truth": "1680.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "total_amount",
+      "extracted": "10080.00",
+      "ground_truth": "10080.00",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "vendor_name",
+      "extracted": "Camden Textiles Ltd",
+      "ground_truth": "Camden Textiles Ltd",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-014",
+      "field": "vendor_tax_id",
+      "extracted": "GB-771-2208-44",
+      "ground_truth": "GB-771-2280-44",
+      "correct": false,
+      "confidence": 0.852,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.63,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "bank_account",
+      "extracted": "US33-CITI-7720-1148",
+      "ground_truth": "US33-CITI-7720-1148",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "due_date",
+      "extracted": "2026-02-14",
+      "ground_truth": "2026-02-14",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "invoice_date",
+      "extracted": "2026-01-15",
+      "ground_truth": "2026-01-15",
+      "correct": true,
+      "confidence": 0.808,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.52,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "invoice_number",
+      "extracted": "AAI-2026-33120",
+      "ground_truth": "AAI-2026-33120",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "po_number",
+      "extracted": "PO-12140",
+      "ground_truth": "PO-11240",
+      "correct": false,
+      "confidence": 0.832,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.58,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "subtotal",
+      "extracted": "5000.00",
+      "ground_truth": "5000.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "tax",
+      "extracted": "0.00",
+      "ground_truth": "0.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "total_amount",
+      "extracted": "5000.00",
+      "ground_truth": "5000.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "vendor_name",
+      "extracted": "Aurora Analytics Inc",
+      "ground_truth": "Aurora Analytics Inc",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-015",
+      "field": "vendor_tax_id",
+      "extracted": "US-27-7741200",
+      "ground_truth": "US-27-7741200",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "bank_account",
+      "extracted": "BCA-3201-8980-1144",
+      "ground_truth": "BCA-3201-8890-1144",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "currency",
+      "extracted": "IDR",
+      "ground_truth": "IDR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "due_date",
+      "extracted": "2026-05-18",
+      "ground_truth": "2026-05-18",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "invoice_date",
+      "extracted": "2025-04-18",
+      "ground_truth": "2026-04-18",
+      "correct": false,
+      "confidence": 0.856,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.64,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "invoice_number",
+      "extracted": "CKM-2026-0488",
+      "ground_truth": "CKM-2026-0488",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "po_number",
+      "extracted": "PO-IDN-6602",
+      "ground_truth": "PO-IDN-6602",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "subtotal",
+      "extracted": "33000000.00",
+      "ground_truth": "33000000.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "tax",
+      "extracted": "3630000.00",
+      "ground_truth": "3630000.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "total_amount",
+      "extracted": "36360000.00",
+      "ground_truth": "36630000.00",
+      "correct": false,
+      "confidence": 0.76,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "vendor_name",
+      "extracted": "PT Cipta Karya Mandiri",
+      "ground_truth": "PT Cipta Karya Mandiri",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-016",
+      "field": "vendor_tax_id",
+      "extracted": "03.220.118.9-077.000",
+      "ground_truth": "03.220.118.9-077.000",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "bank_account",
+      "extracted": "PT50-0002-0123-1234-5678-9051-4",
+      "ground_truth": "PT50-0002-0123-1234-5678-9015-4",
+      "correct": false,
+      "confidence": 0.868,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.67,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "currency",
+      "extracted": "EUR",
+      "ground_truth": "EUR",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "due_date",
+      "extracted": "2026-06-07",
+      "ground_truth": "2026-06-07",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "invoice_date",
+      "extracted": "2026-05-08",
+      "ground_truth": "2026-05-08",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "invoice_number",
+      "extracted": "LF-2026-7720",
+      "ground_truth": "LF-2026-7720",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "po_number",
+      "extracted": "PO-PT-4419",
+      "ground_truth": "PO-PT-4419",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "subtotal",
+      "extracted": "7600.00",
+      "ground_truth": "7600.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "tax",
+      "extracted": "889.00",
+      "ground_truth": "988.00",
+      "correct": false,
+      "confidence": 0.748,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.57,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "total_amount",
+      "extracted": "8588.00",
+      "ground_truth": "8588.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "vendor_name",
+      "extracted": "Lusitania Foods Lda",
+      "ground_truth": "Lusitania Foods Lda",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-017",
+      "field": "vendor_tax_id",
+      "extracted": "PT-509-882-117",
+      "ground_truth": "PT-509-882-117",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "bank_account",
+      "extracted": "US18-USBK-5520-7741",
+      "ground_truth": "US18-USBK-5520-7741",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "currency",
+      "extracted": "USE",
+      "ground_truth": "USD",
+      "correct": false,
+      "confidence": 0.82,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.55,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "due_date",
+      "extracted": "2026-03-28",
+      "ground_truth": "2026-03-28",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "invoice_date",
+      "extracted": "2026-02-26",
+      "ground_truth": "2026-02-26",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "invoice_number",
+      "extracted": "GPH-2026-50012",
+      "ground_truth": "GPH-2026-50012",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "po_number",
+      "extracted": "PO-29980",
+      "ground_truth": "PO-29980",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "subtotal",
+      "extracted": "4500.00",
+      "ground_truth": "4500.00",
+      "correct": true,
+      "confidence": 0.909,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "tax",
+      "extracted": "351.00",
+      "ground_truth": "315.00",
+      "correct": false,
+      "confidence": 0.773,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "total_amount",
+      "extracted": "48150.00",
+      "ground_truth": "4815.00",
+      "correct": false,
+      "confidence": 0.633,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.47,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "vendor_name",
+      "extracted": "Granite Peak Hardware Co",
+      "ground_truth": "Granite Peak Hardware Co",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-018",
+      "field": "vendor_tax_id",
+      "extracted": "US-62-1190334",
+      "ground_truth": "US-62-1190334",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "bank_account",
+      "extracted": "BOC-6217-8800-2143-9001",
+      "ground_truth": "BOC-6217-8800-2143-9001",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "currency",
+      "extracted": "CNY",
+      "ground_truth": "CNY",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "due_date",
+      "extracted": "2026-07-01",
+      "ground_truth": "2026-07-10",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "invoice_date",
+      "extracted": "2026-06-10",
+      "ground_truth": "2026-06-10",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "invoice_number",
+      "extracted": "YJ-2026-440021",
+      "ground_truth": "YJ-2026-440021",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "po_number",
+      "extracted": "CN-PO-77540",
+      "ground_truth": "CN-PO-77450",
+      "correct": false,
+      "confidence": 0.836,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.59,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "subtotal",
+      "extracted": "180000.00",
+      "ground_truth": "180000.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "tax",
+      "extracted": "23400.00",
+      "ground_truth": "23400.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "total_amount",
+      "extracted": "203400.00",
+      "ground_truth": "203400.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "vendor_name",
+      "extracted": "广州市远景制造有限公司",
+      "ground_truth": "广州市远景制造有限公司",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-019",
+      "field": "vendor_tax_id",
+      "extracted": "91440101MA9UF3210K",
+      "ground_truth": "91440101MA9UF3201K",
+      "correct": false,
+      "confidence": 0.856,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.64,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "bank_account",
+      "extracted": "GB61-NWBK-6061-1331-9268-19",
+      "ground_truth": "GB61-NWBK-6016-1331-9268-19",
+      "correct": false,
+      "confidence": 0.864,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.66,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "currency",
+      "extracted": "GBP",
+      "ground_truth": "GBP",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "due_date",
+      "extracted": "2026-05-21",
+      "ground_truth": "2026-05-12",
+      "correct": false,
+      "confidence": 0.868,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.67,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "invoice_date",
+      "extracted": "2026-04-12",
+      "ground_truth": "2026-04-12",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "invoice_number",
+      "extracted": "TVC-2026-2240",
+      "ground_truth": "TVC-2026-2204",
+      "correct": false,
+      "confidence": 0.96,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.9,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "po_number",
+      "extracted": "PO-UK-3380",
+      "ground_truth": "PO-UK-3380",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "subtotal",
+      "extracted": "2200.00",
+      "ground_truth": "2200.00",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "tax",
+      "extracted": "440.00",
+      "ground_truth": "440.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "total_amount",
+      "extracted": "2640.00",
+      "ground_truth": "2640.00",
+      "correct": true,
+      "confidence": 0.976,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "vendor_name",
+      "extracted": "Thames Valley Catering Ltd",
+      "ground_truth": "Thames Valley Catering Ltd",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-020",
+      "field": "vendor_tax_id",
+      "extracted": "GB-204-5519-83",
+      "ground_truth": "GB-204-5519-83",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "bank_account",
+      "extracted": "US90-PNCB-3320-9981",
+      "ground_truth": "US90-PNCB-3320-9981",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "due_date",
+      "extracted": "2026-06-24",
+      "ground_truth": "2026-06-24",
+      "correct": true,
+      "confidence": 0.82,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.55,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "invoice_date",
+      "extracted": "2026-05-25",
+      "ground_truth": "2026-05-25",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "invoice_number",
+      "extracted": "RLP-2026-00890",
+      "ground_truth": "RLP-2026-00890",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "po_number",
+      "extracted": "PO-66120",
+      "ground_truth": "PO-66120",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "subtotal",
+      "extracted": "18000.00",
+      "ground_truth": "18000.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "tax",
+      "extracted": "0.00",
+      "ground_truth": "0.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "total_amount",
+      "extracted": "18000.00",
+      "ground_truth": "18000.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "vendor_name",
+      "extracted": "Redwood Legal Partners LLP",
+      "ground_truth": "Redwood Legal Partners LLP",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-021",
+      "field": "vendor_tax_id",
+      "extracted": "US-83-4402915",
+      "ground_truth": "US-83-4420915",
+      "correct": false,
+      "confidence": 0.86,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.65,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "bank_account",
+      "extracted": "Mandiri-1500-2284-7790",
+      "ground_truth": "Mandiri-1500-2284-7790",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "currency",
+      "extracted": "IDR",
+      "ground_truth": "IDR",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "due_date",
+      "extracted": "2026-04-07",
+      "ground_truth": "2026-04-07",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "invoice_date",
+      "extracted": "2026-03-08",
+      "ground_truth": "2026-03-08",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "invoice_number",
+      "extracted": "BLI-2026-1190",
+      "ground_truth": "BLI-2026-1190",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "po_number",
+      "extracted": "PO-IDN-9912",
+      "ground_truth": "PO-IDN-9921",
+      "correct": false,
+      "confidence": 0.84,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "subtotal",
+      "extracted": "20000000.00",
+      "ground_truth": "22000000.00",
+      "correct": false,
+      "confidence": 0.832,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.58,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "tax",
+      "extracted": "2420000.00",
+      "ground_truth": "2420000.00",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "total_amount",
+      "extracted": "24240000.00",
+      "ground_truth": "24420000.00",
+      "correct": false,
+      "confidence": 0.728,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.52,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "vendor_name",
+      "extracted": "PT Bahari Logistik Indonesia",
+      "ground_truth": "PT Bahari Logistik Indonesia",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-022",
+      "field": "vendor_tax_id",
+      "extracted": "05.117.880.2-055.000",
+      "ground_truth": "05.117.880.2-055.000",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "bank_account",
+      "extracted": "IT60-X054-2811-1010-0000-0123-456",
+      "ground_truth": "IT60-X054-2811-1010-0000-0123-456",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "currency",
+      "extracted": "EUR",
+      "ground_truth": "EUR",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "due_date",
+      "extracted": "2026-03-06",
+      "ground_truth": "2026-03-16",
+      "correct": false,
+      "confidence": 0.848,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.62,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "invoice_date",
+      "extracted": "2026-02-14",
+      "ground_truth": "2026-02-14",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "invoice_number",
+      "extracted": "AMS-2026-6621",
+      "ground_truth": "AMS-2026-6612",
+      "correct": false,
+      "confidence": 0.86,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.65,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "po_number",
+      "extracted": "PO-IT-2218",
+      "ground_truth": "PO-IT-2218",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "subtotal",
+      "extracted": "9400.00",
+      "ground_truth": "9400.00",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "tax",
+      "extracted": "2086.00",
+      "ground_truth": "2068.00",
+      "correct": false,
+      "confidence": 0.748,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.57,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "total_amount",
+      "extracted": "11468.00",
+      "ground_truth": "11468.00",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "vendor_name",
+      "extracted": "Adriatic Marine Supplies Srl",
+      "ground_truth": "Adriatic Marine Supplies Srl",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-023",
+      "field": "vendor_tax_id",
+      "extracted": "IT-04428810231",
+      "ground_truth": "IT-04428810231",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "bank_account",
+      "extracted": "US12-TDBK-4410-2298",
+      "ground_truth": "US12-TDBK-4410-2298",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "currency",
+      "extracted": "USD",
+      "ground_truth": "USD",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "due_date",
+      "extracted": "2026-07-02",
+      "ground_truth": "2026-07-02",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "invoice_date",
+      "extracted": "2026-06-02",
+      "ground_truth": "2026-06-02",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "invoice_number",
+      "extracted": "SMD-2020-0142",
+      "ground_truth": "SMD-2026-0142",
+      "correct": false,
+      "confidence": 0.88,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.7,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "po_number",
+      "extracted": "PO-77130",
+      "ground_truth": "PO-77310",
+      "correct": false,
+      "confidence": 0.84,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "subtotal",
+      "extracted": "26000.00",
+      "ground_truth": "26000.00",
+      "correct": true,
+      "confidence": 0.909,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "tax",
+      "extracted": "182.00",
+      "ground_truth": "1820.00",
+      "correct": false,
+      "confidence": 0.649,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.51,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "total_amount",
+      "extracted": "27820.00",
+      "ground_truth": "27820.00",
+      "correct": true,
+      "confidence": 0.901,
+      "status": "REVIEW",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.94,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "vendor_name",
+      "extracted": "Silverline Medical Devices Inc",
+      "ground_truth": "Silverline Medical Devices Inc",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-024",
+      "field": "vendor_tax_id",
+      "extracted": "US-44-9028217",
+      "ground_truth": "US-44-9082217",
+      "correct": false,
+      "confidence": 0.856,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.64,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "bank_account",
+      "extracted": "CMB-6214-8300-1199-2240",
+      "ground_truth": "CMB-6214-8300-1199-2240",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "currency",
+      "extracted": "CNY",
+      "ground_truth": "CNY",
+      "correct": true,
+      "confidence": 0.996,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.99,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "due_date",
+      "extracted": "2026-06-17",
+      "ground_truth": "2026-06-17",
+      "correct": true,
+      "confidence": 0.984,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.96,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "invoice_date",
+      "extracted": "2026-05-18",
+      "ground_truth": "2026-05-18",
+      "correct": true,
+      "confidence": 0.988,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "invoice_number",
+      "extracted": "LH-2026-009921",
+      "ground_truth": "LH-2026-009921",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "po_number",
+      "extracted": "CN-PO-66210",
+      "ground_truth": "CN-PO-66120",
+      "correct": false,
+      "confidence": 0.84,
+      "status": "REVIEW",
+      "bucket": "0.70-0.90",
+      "signals": {
+        "self_report": 0.6,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "subtotal",
+      "extracted": "64000.00",
+      "ground_truth": "64000.00",
+      "correct": true,
+      "confidence": 0.913,
+      "status": "AUTO",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.97,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "tax",
+      "extracted": "384.00",
+      "ground_truth": "3840.00",
+      "correct": false,
+      "confidence": 0.657,
+      "status": "REVIEW",
+      "bucket": "<0.70",
+      "signals": {
+        "self_report": 0.53,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 0.2
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "total_amount",
+      "extracted": "67840.00",
+      "ground_truth": "67840.00",
+      "correct": true,
+      "confidence": 0.917,
+      "status": "REVIEW",
+      "bucket": "0.90-0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 0.5,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "vendor_name",
+      "extracted": "成都蓝海软件有限公司",
+      "ground_truth": "成都蓝海软件有限公司",
+      "correct": true,
+      "confidence": 0.992,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.98,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    },
+    {
+      "doc": "INV-025",
+      "field": "vendor_tax_id",
+      "extracted": "91510100MA6C2L8X4P",
+      "ground_truth": "91510100MA6C2L8X4P",
+      "correct": true,
+      "confidence": 0.98,
+      "status": "AUTO",
+      "bucket": ">=0.95",
+      "signals": {
+        "self_report": 0.95,
+        "format_validity": 1.0,
+        "arithmetic": 1.0,
+        "bbox_sanity": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Sumber Jaya Logistics",
+    "tax_id": "01.234.567.8-901.000",
+    "bank_account": "1234567890",
+    "total_min": 5000000,
+    "total_max": 20000000
+  },
+  {
+    "name": "广州宏盛贸易有限公司",
+    "tax_id": "91440101MA5XXXXX",
+    "bank_account": "6225880100123456",
+    "total_min": 20000,
+    "total_max": 80000
+  }
+]

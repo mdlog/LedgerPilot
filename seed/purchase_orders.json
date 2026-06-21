@@ -1,0 +1,22 @@
+[
+  {
+    "po_number": "PO-7781",
+    "vendor": "Sumber Jaya Logistics",
+    "total": 13875000,
+    "currency": "IDR",
+    "items": [
+      "Freight forwarding",
+      "Warehouse handling"
+    ]
+  },
+  {
+    "po_number": "PO-8842",
+    "vendor": "广州宏盛贸易有限公司",
+    "total": 51120,
+    "currency": "CNY",
+    "items": [
+      "LED panel light",
+      "LED driver"
+    ]
+  }
+]

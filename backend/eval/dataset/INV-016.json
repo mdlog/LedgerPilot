@@ -1,0 +1,156 @@
+{
+  "extracted": {
+    "coord_space": "norm1000",
+    "fields": {
+      "bank_account": {
+        "bbox_2d": [
+          80,
+          900,
+          520,
+          940
+        ],
+        "confidence": 0.66,
+        "raw_text": "BCA-3201-8980-1144",
+        "value": "BCA-3201-8980-1144"
+      },
+      "currency": {
+        "bbox_2d": [
+          80,
+          150,
+          200,
+          185
+        ],
+        "confidence": 0.98,
+        "raw_text": "IDR",
+        "value": "IDR"
+      },
+      "due_date": {
+        "bbox_2d": [
+          640,
+          150,
+          940,
+          190
+        ],
+        "confidence": 0.95,
+        "raw_text": "2026-05-18",
+        "value": "2026-05-18"
+      },
+      "invoice_date": {
+        "bbox_2d": [
+          640,
+          100,
+          940,
+          140
+        ],
+        "confidence": 0.64,
+        "raw_text": "2025-04-18",
+        "value": "2025-04-18"
+      },
+      "invoice_number": {
+        "bbox_2d": [
+          640,
+          40,
+          940,
+          80
+        ],
+        "confidence": 0.97,
+        "raw_text": "CKM-2026-0488",
+        "value": "CKM-2026-0488"
+      },
+      "po_number": {
+        "bbox_2d": [
+          640,
+          200,
+          940,
+          240
+        ],
+        "confidence": 0.94,
+        "raw_text": "PO-IDN-6602",
+        "value": "PO-IDN-6602"
+      },
+      "subtotal": {
+        "bbox_2d": [
+          700,
+          700,
+          940,
+          740
+        ],
+        "confidence": 0.96,
+        "raw_text": "33000000.00",
+        "value": "33000000.00"
+      },
+      "tax": {
+        "bbox_2d": [
+          700,
+          750,
+          940,
+          790
+        ],
+        "confidence": 0.95,
+        "raw_text": "3630000.00",
+        "value": "3630000.00"
+      },
+      "total_amount": {
+        "bbox_2d": [
+          700,
+          810,
+          1200,
+          860
+        ],
+        "confidence": 0.6,
+        "raw_text": "36360000.00",
+        "value": "36360000.00"
+      },
+      "vendor_name": {
+        "bbox_2d": [
+          80,
+          40,
+          520,
+          90
+        ],
+        "confidence": 0.98,
+        "raw_text": "PT Cipta Karya Mandiri",
+        "value": "PT Cipta Karya Mandiri"
+      },
+      "vendor_tax_id": {
+        "bbox_2d": [
+          80,
+          100,
+          360,
+          135
+        ],
+        "confidence": 0.96,
+        "raw_text": "03.220.118.9-077.000",
+        "value": "03.220.118.9-077.000"
+      }
+    },
+    "line_items": [
+      {
+        "amount": 33000000.0,
+        "bbox_2d": [
+          80,
+          300,
+          940,
+          335
+        ],
+        "description": "Pekerjaan renovasi kantor",
+        "qty": 1,
+        "unit_price": 33000000.0
+      }
+    ]
+  },
+  "ground_truth": {
+    "bank_account": "BCA-3201-8890-1144",
+    "currency": "IDR",
+    "due_date": "2026-05-18",
+    "invoice_date": "2026-04-18",
+    "invoice_number": "CKM-2026-0488",
+    "po_number": "PO-IDN-6602",
+    "subtotal": "33000000.00",
+    "tax": "3630000.00",
+    "total_amount": "36630000.00",
+    "vendor_name": "PT Cipta Karya Mandiri",
+    "vendor_tax_id": "03.220.118.9-077.000"
+  },
+  "key": "INV-016"
+}

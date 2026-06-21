@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+.env.local
+*.key
+
+# Database
+*.db
+*.sqlite3
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime data (uploaded docs, generated thumbnails)
+backend/var/
+data/uploads/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log

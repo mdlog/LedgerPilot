@@ -1,0 +1,156 @@
+{
+  "extracted": {
+    "coord_space": "norm1000",
+    "fields": {
+      "bank_account": {
+        "bbox_2d": [
+          80,
+          900,
+          520,
+          940
+        ],
+        "confidence": 0.96,
+        "raw_text": "IT60-X054-2811-1010-0000-0123-456",
+        "value": "IT60-X054-2811-1010-0000-0123-456"
+      },
+      "currency": {
+        "bbox_2d": [
+          80,
+          150,
+          200,
+          185
+        ],
+        "confidence": 0.99,
+        "raw_text": "EUR",
+        "value": "EUR"
+      },
+      "due_date": {
+        "bbox_2d": [
+          640,
+          150,
+          940,
+          190
+        ],
+        "confidence": 0.62,
+        "raw_text": "2026-03-06",
+        "value": "2026-03-06"
+      },
+      "invoice_date": {
+        "bbox_2d": [
+          640,
+          100,
+          940,
+          140
+        ],
+        "confidence": 0.97,
+        "raw_text": "2026-02-14",
+        "value": "2026-02-14"
+      },
+      "invoice_number": {
+        "bbox_2d": [
+          640,
+          40,
+          940,
+          80
+        ],
+        "confidence": 0.65,
+        "raw_text": "AMS-2026-6621",
+        "value": "AMS-2026-6621"
+      },
+      "po_number": {
+        "bbox_2d": [
+          640,
+          200,
+          940,
+          240
+        ],
+        "confidence": 0.95,
+        "raw_text": "PO-IT-2218",
+        "value": "PO-IT-2218"
+      },
+      "subtotal": {
+        "bbox_2d": [
+          700,
+          700,
+          940,
+          740
+        ],
+        "confidence": 0.97,
+        "raw_text": "9400.00",
+        "value": "9400.00"
+      },
+      "tax": {
+        "bbox_2d": [
+          700,
+          750,
+          700,
+          790
+        ],
+        "confidence": 0.57,
+        "raw_text": "2086.00",
+        "value": "2086.00"
+      },
+      "total_amount": {
+        "bbox_2d": [
+          700,
+          810,
+          940,
+          860
+        ],
+        "confidence": 0.98,
+        "raw_text": "11468.00",
+        "value": "11468.00"
+      },
+      "vendor_name": {
+        "bbox_2d": [
+          80,
+          40,
+          520,
+          90
+        ],
+        "confidence": 0.98,
+        "raw_text": "Adriatic Marine Supplies Srl",
+        "value": "Adriatic Marine Supplies Srl"
+      },
+      "vendor_tax_id": {
+        "bbox_2d": [
+          80,
+          100,
+          360,
+          135
+        ],
+        "confidence": 0.96,
+        "raw_text": "IT-04428810231",
+        "value": "IT-04428810231"
+      }
+    },
+    "line_items": [
+      {
+        "amount": 9400.0,
+        "bbox_2d": [
+          80,
+          300,
+          940,
+          335
+        ],
+        "description": "Marine rope 24mm (m)",
+        "qty": 470,
+        "unit_price": 20.0
+      }
+    ]
+  },
+  "ground_truth": {
+    "bank_account": "IT60-X054-2811-1010-0000-0123-456",
+    "currency": "EUR",
+    "due_date": "2026-03-16",
+    "invoice_date": "2026-02-14",
+    "invoice_number": "AMS-2026-6612",
+    "po_number": "PO-IT-2218",
+    "subtotal": "9400.00",
+    "tax": "2068.00",
+    "total_amount": "11468.00",
+    "vendor_name": "Adriatic Marine Supplies Srl",
+    "vendor_tax_id": "IT-04428810231"
+  },
+  "key": "INV-023"
+}

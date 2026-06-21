@@ -1,0 +1,152 @@
+{
+  "fields": {
+    "vendor_name": {
+      "value": "广州宏盛贸易有限公司",
+      "bbox_2d": [
+        60.0,
+        42.4,
+        620.0,
+        77.8
+      ],
+      "raw_text": "广州宏盛贸易有限公司",
+      "confidence": 0.96
+    },
+    "vendor_tax_id": {
+      "value": "91440101MA5",
+      "bbox_2d": [
+        150.0,
+        106.1,
+        470.0,
+        130.1
+      ],
+      "raw_text": "91440101MA5",
+      "confidence": 0.45
+    },
+    "bank_account": {
+      "value": "6225880100123456",
+      "bbox_2d": [
+        150.0,
+        135.8,
+        470.0,
+        159.8
+      ],
+      "raw_text": "6225880100123456",
+      "confidence": 0.96
+    },
+    "currency": {
+      "value": "CNY",
+      "bbox_2d": [
+        150.0,
+        165.5,
+        270.0,
+        189.5
+      ],
+      "raw_text": "CNY",
+      "confidence": 0.96
+    },
+    "invoice_number": {
+      "value": "HS-2026-0098",
+      "bbox_2d": [
+        760.0,
+        106.1,
+        960.0,
+        130.1
+      ],
+      "raw_text": "HS-2026-0098",
+      "confidence": 0.96
+    },
+    "invoice_date": {
+      "value": "2026-06-12",
+      "bbox_2d": [
+        760.0,
+        135.8,
+        960.0,
+        159.8
+      ],
+      "raw_text": "2026-06-12",
+      "confidence": 0.96
+    },
+    "due_date": {
+      "value": "2026-07-12",
+      "bbox_2d": [
+        760.0,
+        165.5,
+        960.0,
+        189.5
+      ],
+      "raw_text": "2026-07-12",
+      "confidence": 0.96
+    },
+    "po_number": {
+      "value": "PO-8842",
+      "bbox_2d": [
+        760.0,
+        195.2,
+        960.0,
+        219.2
+      ],
+      "raw_text": "PO-8842",
+      "confidence": 0.96
+    },
+    "subtotal": {
+      "value": "48000",
+      "bbox_2d": [
+        740.0,
+        693.1,
+        960.0,
+        717.1
+      ],
+      "raw_text": "48000",
+      "confidence": 0.96
+    },
+    "tax": {
+      "value": "3120",
+      "bbox_2d": [
+        740.0,
+        722.8,
+        960.0,
+        746.8
+      ],
+      "raw_text": "3120",
+      "confidence": 0.96
+    },
+    "total_amount": {
+      "value": "51120",
+      "bbox_2d": [
+        740.0,
+        758.1,
+        960.0,
+        789.3
+      ],
+      "raw_text": "51120",
+      "confidence": 0.96
+    }
+  },
+  "line_items": [
+    {
+      "description": "LED 面板灯 (LED panel light)",
+      "qty": 200,
+      "unit_price": 180,
+      "amount": 36000,
+      "bbox_2d": [
+        60.0,
+        332.4,
+        960.0,
+        356.4
+      ]
+    },
+    {
+      "description": "驱动电源 (LED driver)",
+      "qty": 200,
+      "unit_price": 60,
+      "amount": 12000,
+      "bbox_2d": [
+        60.0,
+        374.8,
+        960.0,
+        398.9
+      ]
+    }
+  ],
+  "coord_space": "norm1000"
+}

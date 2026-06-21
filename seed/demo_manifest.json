@@ -1,0 +1,23 @@
+[
+  {
+    "replay_key": "clean-en",
+    "title": "Sumber Jaya Logistics — INV-2026-0512 (clean)",
+    "image": "clean-en.svg",
+    "image_w": 1000,
+    "image_h": 1414
+  },
+  {
+    "replay_key": "multilingual-zh",
+    "title": "广州宏盛贸易 — HS-2026-0098 (multilingual)",
+    "image": "multilingual-zh.svg",
+    "image_w": 1000,
+    "image_h": 1414
+  },
+  {
+    "replay_key": "hard-fraud",
+    "title": "Sumber Jaya Logistics — INV-2026-0512 (RESUBMITTED)",
+    "image": "hard-fraud.svg",
+    "image_w": 1000,
+    "image_h": 1414
+  }
+]
